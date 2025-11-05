@@ -1,0 +1,7 @@
+model_name,SMAPE error
+Prev Forecaster,0.28346825744025983
+Random Model,0.6772660573146173
+Selected Forecaster,0.20877484077853814
+Prev Forecaster,0.18805171393428985
+Random Model,0.2804921782453745
+Selected Forecaster,0.1531277393086907

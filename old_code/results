@@ -1,0 +1,93 @@
+99 was best epoch with val_mse 0.7441939115524292
+99 was best epoch with val_mse 0.6943913698196411
+99 was best epoch with val_mse 1.0337741374969482
+99 was best epoch with val_mse 0.631503701210022
+96 was best epoch with val_mse 0.9295169115066528
+model name is rnn_a
+smape:  0.69345355
+97 was best epoch with val_mse 0.7525253295898438
+99 was best epoch with val_mse 0.8343496322631836
+99 was best epoch with val_mse 0.7465366125106812
+99 was best epoch with val_mse 0.7799775004386902
+99 was best epoch with val_mse 0.5745543837547302
+model name is rnn_b
+smape:  0.6264395
+90 was best epoch with val_mse 0.9668435454368591
+99 was best epoch with val_mse 0.8061506152153015
+95 was best epoch with val_mse 0.4992237985134125
+99 was best epoch with val_mse 0.6759863495826721
+87 was best epoch with val_mse 0.5506070256233215
+model name is rnn_c
+smape:  0.4857531
+72 was best epoch with val_mse 0.7502020001411438
+99 was best epoch with val_mse 0.6224699020385742
+97 was best epoch with val_mse 0.5694071054458618
+98 was best epoch with val_mse 0.6809683442115784
+99 was best epoch with val_mse 1.082619547843933
+model name is cnn_a
+smape:  0.4628702
+94 was best epoch with val_mse 0.31807953119277954
+99 was best epoch with val_mse 0.5150424838066101
+99 was best epoch with val_mse 0.45792916417121887
+99 was best epoch with val_mse 0.6132081747055054
+98 was best epoch with val_mse 0.3636918067932129
+model name is cnn_b
+smape:  0.42594877
+99 was best epoch with val_mse 0.5080631971359253
+68 was best epoch with val_mse 0.36916330456733704
+76 was best epoch with val_mse 0.3844453990459442
+95 was best epoch with val_mse 0.4983981251716614
+87 was best epoch with val_mse 0.5414119958877563
+model name is cnn_c
+smape:  0.3890246
+88 was best epoch with val_mse 1.0890326499938965
+99 was best epoch with val_mse 1.1315094232559204
+29 was best epoch with val_mse 1.3377225399017334
+97 was best epoch with val_mse 1.1857707500457764
+98 was best epoch with val_mse 1.1635035276412964
+model name is as01_a
+smape:  0.50642204
+86 was best epoch with val_mse 0.784517765045166
+99 was best epoch with val_mse 0.9030371308326721
+91 was best epoch with val_mse 0.8971285820007324
+99 was best epoch with val_mse 0.9840847253799438
+99 was best epoch with val_mse 1.2155369520187378
+model name is as01_b
+smape:  0.62925893
+97 was best epoch with val_mse 0.9043392539024353
+54 was best epoch with val_mse 0.9651234745979309
+70 was best epoch with val_mse 0.9934264421463013
+13 was best epoch with val_mse 1.2698698043823242
+98 was best epoch with val_mse 0.8941999077796936
+model name is as01_c
+smape:  0.4863448
+99 was best epoch with val_mse 1.2166197299957275
+99 was best epoch with val_mse 1.2812621593475342
+99 was best epoch with val_mse 1.1924580335617065
+99 was best epoch with val_mse 1.2421977519989014
+99 was best epoch with val_mse 1.2060447931289673
+model name is as02_a
+smape:  0.8847115
+99 was best epoch with val_mse 1.1787265539169312
+99 was best epoch with val_mse 1.1202304363250732
+99 was best epoch with val_mse 0.9174302816390991
+99 was best epoch with val_mse 1.0498254299163818
+99 was best epoch with val_mse 1.0310662984848022
+model name is as02_b
+smape:  0.81588715
+99 was best epoch with val_mse 1.018446683883667
+99 was best epoch with val_mse 0.7458887696266174
+99 was best epoch with val_mse 0.9565322995185852
+99 was best epoch with val_mse 1.0037294626235962
+99 was best epoch with val_mse 1.1234179735183716
+model name is as02_c
+smape:  0.7899977
+99 was best epoch with val_mse 1.139419674873352
+99 was best epoch with val_mse 1.209861397743225
+99 was best epoch with val_mse 1.186600923538208
+99 was best epoch with val_mse 1.350102424621582
+99 was best epoch with val_mse 1.5420010089874268
+model name is lstm_a
+smape:  0.5965719
+model name is adaptive_mixture
+smape:  0.46086925

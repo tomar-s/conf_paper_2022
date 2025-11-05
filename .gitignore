@@ -1,0 +1,17 @@
+launch.json
+.vscode
+test.py
+*.pyc
+results_*.zip# Large data files
+incremental_code/data/
+incremental_code/datasets/
+*.tsf
+*.txt
+# Virtual environments
+*_env/
+venv/
+env/
+python=3.9
+# Python cache
+__pycache__/
+*.pyc

@@ -1,0 +1,15 @@
+model_name,SMAPE error
+PS-PGSM,0.5579871592902336
+Prev Best,0.5413849851990906
+PS-PGSM,0.07584226850965885
+Prev Best,0.05792364059385743
+
+
+Time taken by 5run of all iterations for train_original
+--- 103011.66702008247 seconds ---
+
+
+Time taken by 5run of all iterations for prev best
+--- 41091.02291917801 seconds ---
+Time taken by 1run of all iterations
+--- 8112.453989267349 seconds ---
